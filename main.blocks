@@ -1,0 +1,79 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="=nA-.^Z!6U/92m]|g*B5">,</variable><variable id="ltrw8_U,n#$u8RWOI6c$">reproducir secuencia</variable></variables><block type="device_button_event" id="=*r+t8|k,A6kv+Rv=f1m" x="0" y="0"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="controls_repeat_ext" id="}^Q70._@+uTjg)@_pUHY"><value name="TIMES"><shadow type="math_whole_number" id=":9rD4IwL[STISO`:foV7"><field name="NUM">8</field></shadow></value><statement name="DO"><block type="music_playable_play" id="_BmL9_].8f{SEN[6{3x9"><field name="playbackMode">music.PlaybackMode.InBackground</field><value name="toPlay"><shadow type="music_string_playable" id="!::qKWMn2xK?1^cKLK.3"><value name="melody"><shadow type="melody_editor" id="sd}ns$bJtCJW|QbI!n#D"><field name="melody">"C5 - - - - - - - "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id="dFx_s9yph:Zsmyvv5myV"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">400</field></shadow></value></shadow></value><next><block type="device_show_leds" id="81Pd+NcTfo(wW)idRuuP"><field name="LEDS">`
+        . # . # . 
+        # # # # # 
+        # # # # # 
+        . # # # . 
+        . . # . .
+        `</field><next><block type="device_pause" id="d]Fz9sptG,)d9~7sb`rz"><value name="pause"><shadow type="timePicker" id="U0:65s{0ml)ke5(?g3FR"><field name="ms">50</field></shadow></value><next><block type="device_show_leds" id="qWU/R)thQ!dv3p)}c1rQ"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . # # # . 
+        . . # . . 
+        . . . . .
+        `</field><next><block type="device_pause" id="Fqcmd-cXkT2D#5WTz1o^"><value name="pause"><shadow type="timePicker" id="NV3S{A~;Q/Hj(HANwc}A"><field name="ms">50</field></shadow></value></block></next></block></next></block></next></block></next></block></statement><next><block type="music_playable_play" id="H2D~X+w9%*kQkdbd{:jB"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_string_playable" id="Pum$0S+^P(Dda^{p3O-y"><value name="melody"><shadow type="melody_editor" id=":%_^RcFI|NNe*$|[@1[}"><field name="melody">"C5 - C5 - C5 - C5 - "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id=":xk!~6lE4*f|Q]wHJ?)O"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">400</field></shadow></value></shadow></value><next><block type="device_show_leds" id="%?JkFr0teT^Tp;K8vd]h"><field name="LEDS">`
+        # # # # # 
+        # . . . . 
+        # # # # # 
+        . . . . # 
+        # # # # #
+        `</field><next><block type="device_pause" id="Xn,L@7g%^mY%,3^?o-@t"><value name="pause"><shadow type="timePicker" id="{ty%3*Xp#GT=PF7t6-_O"><field name="ms">500</field></shadow></value><next><block type="music_playable_play" id="N0%aa,ubaJ;jegKBNn(J"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_string_playable" id="ZS|6L=u/]lK0f$1mz=+w"><value name="melody"><shadow type="melody_editor" id="k@XY!dI9_8H5;[Hu17d6"><field name="melody">"C5 - C5 - C5 - C5 - "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id="I$/f7)TG$!=F{rvPZF2N"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">400</field></shadow></value></shadow></value><next><block type="device_show_leds" id="n6+AdflS.rWTn8[1P{Gj"><field name="LEDS">`
+        # # # # # 
+        # . . . # 
+        # . . . # 
+        # . . . # 
+        # # # # #
+        `</field><next><block type="device_pause" id="DvZ%e,-4E8[JFb8@5XK."><value name="pause"><shadow type="timePicker" id="}vehhxrFNSNDh[nMtis1"><field name="ms">500</field></shadow></value><next><block type="music_playable_play" id="yDMmyjK^m]pct(Y^ZD~]"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_string_playable" id="_g%53Gw@Sv2{t5m8c:?4"><value name="melody"><shadow type="melody_editor" id="mo{wwHg(BX2.{VCP+Vk$"><field name="melody">"C5 - C5 - C5 - C5 - "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id="A.$B9G/^Su?]xG4#zazC"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">400</field></shadow></value></shadow></value><next><block type="device_show_leds" id="2Jbf|m30pXtUAQ-`7o.w"><field name="LEDS">`
+        # # # # # 
+        # . . . . 
+        # # # # # 
+        . . . . # 
+        # # # # #
+        `</field><next><block type="device_pause" id="$3trbfL]f{]/H*6=Tl+D"><value name="pause"><shadow type="timePicker" id="~U*~MC(Epyqy7nJf:M.:"><field name="ms">500</field></shadow></value><next><block type="controls_repeat_ext" id=")2#roM|Ho0{PwE$LPUAH"><value name="TIMES"><shadow type="math_whole_number" id="|9la-SbRIhvp*pvaV0A3"><field name="NUM">4</field></shadow></value><statement name="DO"><block type="music_playable_play" id="7x!s3Nf}919Buh@p7Zko"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_string_playable" id="(B_x)ks)Y~g7oRxMPqgz"><value name="melody"><shadow type="melody_editor" id="KRgYf_,FvsEt;#8w4cR$"><field name="melody">"C5 C5 C5 C5 C5 C5 C5 C5 "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id="YyJWI6QU2{/j[M7q_[Lf"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">120</field></shadow></value></shadow></value><next><block type="device_show_leds" id="R.,J|$84]h~53K[eCl^a"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        # # # # # 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="P`PQ2C@NLqLnv`i4?ra4"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field></block></next></block></next></block></statement><next><block type="device_show_leds" id="TUs8ec8=;yAiY~#Ku7O$"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        # # # # # 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_pause" id="R}}P5[Yn3Gg.}gZp$YT="><value name="pause"><shadow type="timePicker" id="|Ly1*9ZwOlR-;.5oNAV,"><field name="ms">2000</field></shadow></value><next><block type="device_show_leds" id="aZ`ngiEtww3veqn:J:dA"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . # # # . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_pause" id=".{cxs2d9^$}tw0=hL!5)"><value name="pause"><shadow type="timePicker" id="JeXj*ukH;rKMvW{wElqd"><field name="ms">120</field></shadow></value><next><block type="device_show_leds" id="cjp2*J6M(cT5k5mO;9-b"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . # . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_pause" id="viwmN95DQ[-Em5!$5^W~"><value name="pause"><shadow type="timePicker" id="zZ3lV~8T$ayVX^Zj=Cc#"><field name="ms">120</field></shadow></value><next><block type="device_show_leds" id=":iZw97/Gh$U%Q6{wWLN8"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_pause" id="(+O-bcEQbVHGhVn8BjZ1"><value name="pause"><shadow type="timePicker" id="{N}-?o_,ybN2+s{LHH5q"><field name="ms">1500</field></shadow></value><next><block type="controls_repeat_ext" id="/BL;{llNt8#4kPG,V%,D"><value name="TIMES"><shadow type="math_whole_number" id="3jS8Q#_86qx|,5udStnX"><field name="NUM">6</field></shadow></value><statement name="DO"><block type="music_playable_play" id="pl/,IA):lL^rgdHKfTOY"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_string_playable" id="*Etf]ojcgsBI0#h/;q#5"><value name="melody"><shadow type="melody_editor" id="lMQ`Y=9D-2H%:kaujYGU"><field name="melody">"C5 - - - - - - - "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id="q4XDi7)U.,Fd%emWv}b1"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">400</field></shadow></value></shadow></value><next><block type="device_show_leds" id="aKySrxT{mz*CAIiS]Fs8"><field name="LEDS">`
+        . # . # . 
+        # # # # # 
+        # # # # # 
+        . # # # . 
+        . . # . .
+        `</field><next><block type="device_pause" id="!_iAv$KuFK.B:|gc+mu5"><value name="pause"><shadow type="timePicker" id=",ZTs~xKYS:bUUE]!A7?l"><field name="ms">500</field></shadow></value><next><block type="device_show_leds" id="@VEJQ{H1)1IuK@/IJ}?n"><field name="LEDS">`
+        . . . . . 
+        . # . # . 
+        . # # # . 
+        . . # . . 
+        . . . . .
+        `</field><next><block type="device_pause" id="1DHRVBY6PfwZgF5bTiMa"><value name="pause"><shadow type="timePicker" id="(mhq+iGdTxztwa-N@*;;"><field name="ms">500</field></shadow></value></block></next></block></next></block></next></block></next></block></statement></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block></xml>
